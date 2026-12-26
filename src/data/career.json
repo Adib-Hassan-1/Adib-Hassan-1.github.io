@@ -1,6 +1,13 @@
 {
   "experience": [
     {
+      "role": "Lecturer",
+      "organization": "Atish Dipankar University of Science and Technology",
+      "period": "01/01/2027",
+      "url": "https://eee.adust.edu.bd/people",
+      "urlTitle": "EEE Department, ADUST"
+    },
+    {
       "role": "Chair",
       "organization": "IEEE RUET STUDENT BRANCH",
       "period": "10/11/2022 to 01/09/2026",
